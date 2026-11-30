@@ -1,0 +1,10 @@
+Pon aquí los archivos de la tipografía PP Neue Montreal, con estos nombres exactos:
+
+  PPNeueMontreal-Book.otf
+  PPNeueMontreal-Medium.otf
+  PPNeueMontreal-Italic.otf
+
+Se descargan gratis (versión "free to try", para uso personal y portafolio) en
+https://pangrampangram.com/products/neue-montreal
+Te llegan por correo en un zip; copia esos tres .otf a esta carpeta.
+Si los nombres vienen distintos, cámbialos para que queden igual que arriba.
